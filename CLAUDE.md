@@ -1,7 +1,7 @@
 # Regras do Cute Race (ler antes de mexer)
 
 Jogo 3D de corrida e pulos com Lua, Estrela, Ovelhinha, Ursinho e Corujinha.
-Nome atual: **Cute Race** (antes "Corrida dos Bichinhos"), versão 19 —
+Nome atual: **Cute Race** (antes "Corrida dos Bichinhos"), versão 20 —
 6 níveis × 14 fases (84 fases), portais, orbes, moedas secretas, modo treino,
 loja e ajustes. O nome do repositório e o `id` do manifesto NÃO mudaram.
 Publicado como aplicativo independente (PWA) neste repositório:
@@ -15,7 +15,7 @@ repositório `nane7jogos.github.io`). Resumo do que vale para este jogo:
 2. **Service worker só do próprio jogo** (`service-worker.js` na raiz, para o
    escopo cobrir a página do jogo).
    - O nome do cache começa com o prefixo do jogo: `corrida-dos-bichinhos-`
-     (hoje `corrida-dos-bichinhos-v2`; subir o número ao mudar o
+     (hoje `corrida-dos-bichinhos-v3`; subir o número ao mudar o
      `service-worker.js`).
    - No `activate`, apagar **só** os caches com o próprio prefixo.
    - Arquivos do jogo: rede primeiro. Arquivos externos: cache primeiro.
