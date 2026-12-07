@@ -1,6 +1,9 @@
-# Regras do Corrida dos Bichinhos (ler antes de mexer)
+# Regras do Cute Race (ler antes de mexer)
 
 Jogo 3D de corrida e pulos com Lua, Estrela, Ovelhinha, Ursinho e Corujinha.
+Nome atual: **Cute Race** (antes "Corrida dos Bichinhos"), versão 19 —
+6 níveis × 14 fases (84 fases), portais, orbes, moedas secretas, modo treino,
+loja e ajustes. O nome do repositório e o `id` do manifesto NÃO mudaram.
 Publicado como aplicativo independente (PWA) neste repositório:
 https://nane7jogos.github.io/Corrida-dos-Bichinhos/
 
@@ -12,7 +15,7 @@ repositório `nane7jogos.github.io`). Resumo do que vale para este jogo:
 2. **Service worker só do próprio jogo** (`service-worker.js` na raiz, para o
    escopo cobrir a página do jogo).
    - O nome do cache começa com o prefixo do jogo: `corrida-dos-bichinhos-`
-     (hoje `corrida-dos-bichinhos-v1`; subir o número ao mudar o
+     (hoje `corrida-dos-bichinhos-v2`; subir o número ao mudar o
      `service-worker.js`).
    - No `activate`, apagar **só** os caches com o próprio prefixo.
    - Arquivos do jogo: rede primeiro. Arquivos externos: cache primeiro.
@@ -48,16 +51,16 @@ repositório `nane7jogos.github.io`). Resumo do que vale para este jogo:
 | Vida na Cidade RP | `vidaCidadeRP`, `vidaCidadeRPon`, `vidaCidadeRPId`, `vidaCidadeRPSala`, `vidaCidadeRPBk`, `vidaCidadeRPBkT`, `vcrpCfg` | `vidacidaderp-` |
 | Racha Nitro | `rachanitro-` | `rachanitro-` |
 | Fábrica de Jogos | `fabrica-` | `fabrica-` |
-| **Corrida dos Bichinhos (este jogo)** | **`bichinhos3d`** (reservado; sem save ainda) | **`corrida-dos-bichinhos-`** |
+| **Cute Race (este jogo)** | **`bichinhos3d`** (reservado; sem save ainda) | **`corrida-dos-bichinhos-`** |
 
 ## Arquivos deste repositório
 
 - `index.html` — o jogo inteiro (biblioteca 3D embutida, música de guitarra
-  sintetizada, 5 bichinhos).
+  sintetizada, 5 bichinhos, 6 níveis × 14 fases).
 - `manifest.webmanifest` — nome, ícone e `id` do app instalado.
 - `service-worker.js` — NA RAIZ, para controlar a página do jogo e o offline.
-- `icon-192.png`, `icon-512.png` — ícone do jogo (lua e Ovelhinha).
-  O `icon-512.png` foi ampliado a partir do ícone original de 192 px.
+- `icon-192.png`, `icon-512.png` — ícone do jogo (a turma toda em 3D, com a
+  lua cheia, fundo roxo preenchendo o quadrado inteiro).
 - `icon-maskable-512.png` — ícone com margem de segurança para o formato
   redondo do Android.
 - `README.md` — como jogar e como instalar.

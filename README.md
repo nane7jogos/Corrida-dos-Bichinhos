@@ -1,6 +1,8 @@
-# Corrida dos Bichinhos
+# Cute Race
 
-Jogo 3D de corrida e pulos com Lua, Estrela, Ovelhinha, Ursinho e Corujinha.
+Jogo 3D de corrida e pulos com Lua, Estrela, Ovelhinha, Ursinho e Corujinha
+(antes chamado "Corrida dos Bichinhos"). Versão 19: 6 níveis × 14 fases,
+portais, orbes, moedas secretas e modo treino.
 Corre sozinho, pula dos espinhos e pega as estrelinhas — feito para jogar com
 um toque no celular, no estilo Geometry Dash.
 

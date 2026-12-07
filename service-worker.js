@@ -1,4 +1,4 @@
-/* Corrida dos Bichinhos — service worker na RAIZ do repositório.
+/* Cute Race (antes Corrida dos Bichinhos) — service worker na RAIZ do repositório.
    Cuida só deste jogo. Regras (CLAUDE.md da Nane7jogos):
    - cache com o prefixo próprio do jogo;
    - arquivos do jogo: rede primeiro (no-cache), cai para o cache sem internet;
@@ -7,7 +7,7 @@
    - nunca tocar em caches nem dados de outros jogos.
    Ao mudar qualquer arquivo importante, subir o número de VERSION. */
 var PREFIX = 'corrida-dos-bichinhos-';
-var VERSION = 'v1';
+var VERSION = 'v2';
 var CACHE = PREFIX + VERSION;
 var CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
